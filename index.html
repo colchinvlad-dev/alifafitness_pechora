@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
@@ -9,16 +9,63 @@
 <link href="assets/style/style.css" rel="stylesheet">
 </head>
 <body>
+  <!-- Preloader menu -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-head">
+      <img src="assets/media/img/logo-wordmark.svg" alt="ALFAFITNESS" class="preloader-logo">
+      <p class="preloader-slogan">Твоя сила. Твои правила.</p>
+    </div>
+    <nav class="preloader-grid" aria-label="Быстрый переход">
+      <a href="#about" class="preloader-card pc-about" data-pre-to="about">
+        <span class="pc-num">01</span>
+        <span class="pc-label">О нас</span>
+      </a>
+      <a href="#novelties" class="preloader-card pc-novelties" data-pre-to="novelties">
+        <span class="pc-num">02</span>
+        <span class="pc-label">Новинки</span>
+      </a>
+      <a href="#trainers" class="preloader-card pc-trainers" data-pre-to="trainers">
+        <span class="pc-num">03</span>
+        <span class="pc-label">Тренеры</span>
+      </a>
+      <a href="#pricing" class="preloader-card pc-pricing" data-pre-to="pricing">
+        <span class="pc-num">04</span>
+        <span class="pc-label">Абонементы</span>
+      </a>
+      <a href="#news" class="preloader-card pc-news" data-pre-to="news">
+        <span class="pc-num">05</span>
+        <span class="pc-label">Новости</span>
+      </a>
+      <a href="#top" class="preloader-card pc-plan" data-pre-to="hero">
+        <span class="pc-num">06</span>
+        <span class="pc-label">Наверх</span>
+      </a>
+    </nav>
+  </div>
   
 <!-- Top bar -->
-<div class="topbar">
-  <div class="container topbar-inner">
-    <span>Печора, ул. Николая Островского, 52б</span>
-    <span>+7 (912) 138-10-77</span>
+<div class="topbar" data-load><div class="container topbar-inner">
+    <div class="topbar-left">
+      <span class="tb-item">
+        <svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Печора, ул. Николая Островского, 52б
+      </span>
+      <span class="tb-item">
+        <svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <span class="tb-now" id="topbarNow">Пн–Вс 9:00–22:00</span>
+        <span class="tb-status" id="topbarStatus" role="status">Сегодня открыто</span>
+      </span>
+    </div>
+    <div class="topbar-right">
+      <a class="tb-item tb-link" href="tel:+79121381077">
+        <svg class="tb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        +7 (912) 138-10-77
+      </a>
+    </div>
   </div>
 </div>
 <!-- Header -->
-<header class="header">
+<header class="header" data-load>
   <div class="container nav">
     <a href="#top" class="logo" aria-label="ALFAFITNESS на главную">
       <img src="assets/media/img/logo-wordmark.svg" alt="ALFAFITNESS">
@@ -43,21 +90,61 @@
 <main id="top">
 
 <!-- Hero -->
-<section class="hero">
-  <div class="hero-bg" role="img" aria-label="Тренажёрный зал ALFAFITNESS"></div>
-  <div class="container hero-grid">
-    <div class="hero-content">
-      <div class="hero-eyebrow">Альфа Фитнес / Печора</div>
-      <h1>Твоя сила.<br><span class="accent">Твои правила.</span></h1>
-      <p class="hero-sub">Современный зал, персональный подход и энергия, которая меняет каждый день.</p>
-      <div class="hero-btns">
-        <a href="#pricing" class="btn btn-lime">Начать тренироваться</a>
-        <a href="#about" class="link-arrow">Познакомиться с клубом</a>
+<section class="hero" id="hero" data-load>
+  <div class="slider" data-slider>
+    <div class="slide is-active">
+      <div class="slide-bg"><img src="assets/media/img/hero-gym.jpg" alt=""></div>
+      <div class="container slide-content">
+        <div class="slide-inner">
+          <div class="hero-eyebrow">Альфа Фитнес / Печора</div>
+          <h1>Твоя сила.<br><span class="accent">Твои правила.</span></h1>
+          <p class="hero-sub">Современный зал, персональный подход и энергия, которая меняет каждый день.</p>
+          <div class="hero-btns">
+            <a href="#pricing" class="btn btn-lime">Начать тренироваться</a>
+            <a href="#about" class="link-arrow">Познакомиться с клубом</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide">
+      <div class="slide-bg"><img src="assets/media/img/gym-wide.jpg" alt=""></div>
+      <div class="container slide-content">
+        <div class="slide-inner">
+          <div class="hero-eyebrow">Функциональный тренинг</div>
+          <h1>Движение —<br><span class="accent">это свобода.</span></h1>
+          <p class="hero-sub">Тренируй выносливость, силу и координацию в зоне функционального тренинга.</p>
+          <div class="hero-btns">
+            <a href="#novelties" class="btn btn-lime">Смотреть новинки</a>
+            <a href="#pricing" class="link-arrow">Выбрать абонемент</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide">
+      <div class="slide-bg"><img src="assets/media/img/cardio.jpg" alt=""></div>
+      <div class="container slide-content">
+        <div class="slide-inner">
+          <div class="hero-eyebrow">Восстановление</div>
+          <h1>Сила — внутри.<br><span class="accent">Баланс — снаружи.</span></h1>
+          <p class="hero-sub">Сауна, солярий и массаж: забота о теле после каждой тренировки.</p>
+          <div class="hero-btns">
+            <a href="#pricing" class="btn btn-lime">Записаться в клуб</a>
+            <a href="#top" class="link-arrow">Узнать больше</a>
+          </div>
+        </div>
       </div>
     </div>
   </div>
+
+  <div class="slider-nav">
+    <button class="slider-arrow" data-slider-prev aria-label="Предыдущий слайд">‹</button>
+    <div class="slider-dots" data-slider-dots></div>
+    <button class="slider-arrow" data-slider-next aria-label="Следующий слайд">›</button>
+  </div>
+
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
+      <div><span>+</span>Тренажёрный зал <span>+</span>Персональные тренировки <span>+</span>Сауна и солярий <span>+</span>Массаж</div>
       <div><span>+</span>Тренажёрный зал <span>+</span>Персональные тренировки <span>+</span>Сауна и солярий <span>+</span>Массаж</div>
       <div><span>+</span>Тренажёрный зал <span>+</span>Персональные тренировки <span>+</span>Сауна и солярий <span>+</span>Массаж</div>
     </div>
@@ -65,37 +152,74 @@
 </section>
 
 <!-- About -->
-<section class="section-pad" id="about">
-  <div class="container about-grid">
-    <div class="about-media">
-      <img src="assets/media/img/gym-about.jpg" alt="Кардио-зона и тренажёрный зал ALFAFITNESS">
-      <div class="about-plate">
-        <strong>Твоя точка опоры</strong>
-        <small>В зале. В движении. В жизни.</small>
+<section class="section-pad" id="about" data-reveal-group>
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text" data-reveal>
+        <div class="kicker">01 / О нас</div>
+        <h2>Место, где ты становишься <span class="accent">сильнее</span></h2>
+        <p class="about-p">«Альфа Фитнес» — пространство для тех, кто выбирает движение. Здесь можно начать с нуля, вернуться в форму или поставить перед собой новую цель. Тренажёрный зал и персональные тренировки. А после нагрузки — сауна, солярий и массаж.</p>
+      </div>
+      <div class="about-media" data-reveal>
+        <img src="assets/media/img/gym-about.jpg" alt="Кардио-зона и тренажёрный зал ALFAFITNESS">
+        <div class="about-plate">
+          <strong>Твоя точка опоры</strong>
+          <small>В зале. В движении. В жизни.</small>
+        </div>
       </div>
     </div>
-    <div class="about-text">
-      <div class="kicker">01 / О нас</div>
-      <h2>Место, где ты становишься <span class="accent">сильнее</span></h2>
-      <p>«Альфа Фитнес» — пространство для тех, кто выбирает движение. Здесь можно начать с нуля, вернуться в форму или поставить перед собой новую цель. Тренажёрный зал и персональные тренировки. А после нагрузки — сауна, солярий и массаж.</p>
-      <a href="#novelties" class="link-arrow link-arrow-ink black_link">Больше о клубе</a>
+
+    <div class="about-extras" id="aboutExtras">
+      <div class="about-extras-inner">
+        <div class="about-grid about-block reveal-y">
+          <div class="about-media">
+            <img src="assets/media/img/strength.jpg" alt="Персональные тренировки с тренером">
+            <div class="about-plate">
+              <strong>Твой личный тренер</strong>
+              <small>От первого повторения до новых вершин</small>
+            </div>
+          </div>
+          <div class="about-text">
+            <p class="about-p">Здесь не устраивают гонку за чужими результатами. Тренеры «Альфы» строят программу вокруг тебя: от первого разминочного круга до той нагрузки, после которой ты чувствуешь — ты стал сильнее, чем вчера. Каждое повторение и каждый подход имеют смысл.</p>
+          </div>
+        </div>
+
+        <div class="about-grid about-block reveal-y">
+          <div class="about-text">
+            <p class="about-p">А когда тренировка позади, клуб продолжает заботиться о тебе. Сауна и солярий помогают восстановиться, массаж снимает напряжение, а живоё сообщество единомышленников не даёт остановиться на полпути. Движение здесь — это образ жизни, а не расписание.</p>
+          </div>
+          <div class="about-media">
+            <img src="assets/media/img/cardio.jpg" alt="Сауна и восстановление после тренировки">
+            <div class="about-plate">
+              <strong>Забота после нагрузок</strong>
+              <small>Восстановление — часть результата</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-more-wrap">
+      <button class="about-more" id="aboutMore" aria-expanded="false" aria-controls="aboutExtras">
+        <span class="am-plus">+</span><span class="am-text">Больше о клубе</span>
+      </button>
     </div>
   </div>
 </section>
 
 <!-- Novelties -->
-<section class="section-pad gray" id="novelties" style="background:#eef0e6">
+<section class="section-pad gray" id="novelties" style="background:#eef0e6" data-reveal-group>
   <div class="container">
-    <div class="sec-head">
+    <div class="sec-head" data-reveal>
       <div>
         <div class="kicker" style="color:var(--gray)">02 / Новинки</div>
         <h2 style="margin-top:12px">Новая энергия <span class="accent">тренировок</span></h2>
       </div>
       <p class="kicker" style="text-align:right;color:var(--gray)">Найди то, что заряжает именно тебя</p>
     </div>
-    <div class="carousel" data-carousel>
+    <div class="carousel" data-carousel="novel" data-reveal>
       <div class="novel-grid carousel-track">
-        <article class="card">
+        <article class="card" data-desc="Комплекс на всё тело: кроссфит-кольца, слайдеры, медболы и тренажёры TRX. Развивает выносливость, координацию и взрывную силу. Занятия проходят как в группе, так и индивидуально с тренером.">
           <div class="card-img">
             <img src="assets/media/img/gym-wide.jpg" alt="Функциональный тренинг">
             <span class="tag">Новое направление</span>
@@ -103,10 +227,10 @@
           <div class="card-body">
             <h3>Функциональный тренинг</h3>
             <p>Больше движения, больше выносливости.</p>
-            <a href="#pricing" class="card-link">Узнать больше</a>
+            <button class="card-link" data-novel>Узнать больше</button>
           </div>
         </article>
-        <article class="card">
+        <article class="card" data-desc="Сауна и массаж помогают снять напряжение после силовой тренировки, ускоряют восстановление мышц и улучшают сон. Комбинируйте: зал + сауна + массаж — и забирайте максимум от каждого визита.">
           <div class="card-img">
             <img src="assets/media/img/sauna.jpg" alt="Сауна">
             <span class="tag">После тренировки</span>
@@ -114,10 +238,10 @@
           <div class="card-body">
             <h3>Восстановление после зала</h3>
             <p>Сауна и массаж для твоего баланса.</p>
-            <a href="#pricing" class="card-link">Узнать больше</a>
+            <button class="card-link" data-novel>Узнать больше</button>
           </div>
         </article>
-        <article class="card">
+        <article class="card" data-desc="Персональные тренировки полностью подстраиваются под ваш уровень и цель: похудение, набор массы, тонус или восстановление. Тренер составит программу, будет следить за техникой и мотивировать на каждом занятии.">
           <div class="card-img">
             <img src="assets/media/img/strength.jpg" alt="Персональные тренировки">
             <span class="tag">С тренером</span>
@@ -125,10 +249,10 @@
           <div class="card-body">
             <h3>Персональный старт</h3>
             <p>Тренировки под твои ритм и цели.</p>
-            <a href="#trainers" class="card-link">Узнать больше</a>
+            <button class="card-link" data-novel>Узнать больше</button>
           </div>
         </article>
-        <article class="card">
+        <article class="card" data-desc="Кардио-зона оборудована беговыми дорожками, эллиптическими и велотренажёрами. Укрепляйте сердце и сосуды, сжигайте калории и повышайте общую выносливость с программами разной интенсивности.">
           <div class="card-img">
             <img src="assets/media/img/cardio.jpg" alt="Кардио-зона">
             <span class="tag">Для выносливости</span>
@@ -136,10 +260,10 @@
           <div class="card-body">
             <h3>Кардио-зона</h3>
             <p>Беговые дорожки и велотренажёры для твоего сердца.</p>
-            <a href="#pricing" class="card-link">Узнать больше</a>
+            <button class="card-link" data-novel>Узнать больше</button>
           </div>
         </article>
-        <article class="card">
+        <article class="card" data-desc="Большой выбор свободных весов: гантели, штанги, диски и стойки для базовых упражнений. Идеальное место, чтобы выстроить технику приседаний, жима и тяги под чутким контролем тренера.">
           <div class="card-img">
             <img src="assets/media/img/hero-gym.jpg" alt="Тренажёрный зал">
             <span class="tag">Свободные веса</span>
@@ -147,10 +271,10 @@
           <div class="card-body">
             <h3>Зона свободных весов</h3>
             <p>Гантели, штанги и диски для базовой базы.</p>
-            <a href="#pricing" class="card-link">Узнать больше</a>
+            <button class="card-link" data-novel>Узнать больше</button>
           </div>
         </article>
-        <article class="card">
+        <article class="card" data-desc="Дружелюбный старт для новичков: вводная тренировка, знакомство с оборудованием и простые программы, которые помогают мягко войти в регулярный режим тренировок без страха и перегрузок.">
           <div class="card-img">
             <img src="assets/media/img/gym-about.jpg" alt="Зал на выбор">
             <span class="tag">Для новичков</span>
@@ -158,7 +282,7 @@
           <div class="card-body">
             <h3>Зал для старта</h3>
             <p>Удобный вход в режим регулярных тренировок.</p>
-            <a href="#pricing" class="card-link">Узнать больше</a>
+            <button class="card-link" data-novel>Узнать больше</button>
           </div>
         </article>
       </div>
@@ -171,55 +295,55 @@
 </section>
 
 <!-- Trainers -->
-<section class="section-pad dark-sec" id="trainers">
+<section class="section-pad dark-sec" id="trainers" data-reveal-group>
   <div class="container">
-    <div class="sec-head">
+    <div class="sec-head" data-reveal>
       <div>
         <div class="kicker">03 / Тренеры</div>
         <h2 style="margin-top:12px">Твоя команда <span class="accent">поддержки</span></h2>
       </div>
       <p class="kicker dark-note" style="text-align:right">Помогут начать. Научат большему.</p>
     </div>
-    <div class="carousel" data-carousel>
+    <div class="carousel" data-carousel="trainer" data-reveal>
       <div class="trainer-grid carousel-track">
-        <article class="trainer">
+        <article class="trainer" data-desc="Мастер спорта по тяжёлой атлетике. Помогает набрать мышечную массу, выстроить технику базовых упражнений и следить за прогрессом. Более 10 лет работы с атлетами разного уровня.">
           <div class="trainer-img"><img src="assets/media/img/trainer-anatoliy.jpg" alt="Анатолий Решетников"></div>
           <div class="trainer-body">
             <h3>Анатолий Решетников</h3>
             <div class="trainer-role">Силовой тренинг · Набор мышечной массы</div>
-            <a href="#pricing" class="trainer-link">Записаться к тренеру</a>
+            <button class="trainer-link" data-trainer>Записаться к тренеру</button>
           </div>
         </article>
-        <article class="trainer">
+        <article class="trainer" data-desc="Дипломированный тренер по силовому и функциональному тренингу. Специализируется на комплексных программах, которые развивают силу, выносливость и подвижность одновременно.">
           <div class="trainer-img"><img src="assets/media/img/trainer-dmitriy.jpg" alt="Дмитрий Маркевич"></div>
           <div class="trainer-body">
             <h3>Дмитрий Маркевич</h3>
             <div class="trainer-role">Силовой тренинг · Функциональный тренинг</div>
-            <a href="#pricing" class="trainer-link">Записаться к тренеру</a>
+            <button class="trainer-link" data-trainer>Записаться к тренеру</button>
           </div>
         </article>
-        <article class="trainer">
+        <article class="trainer" data-desc="Сертифицированный тренер по фитнесу. Помогает поддерживать форму, мягко вводит новичков в регулярные тренировки и строит программы без перегрузок и травм.">
           <div class="trainer-img"><img src="assets/media/img/trainer-olesya.jpg" alt="Олеся Липина"></div>
           <div class="trainer-body">
             <h3>Олеся Липина</h3>
             <div class="trainer-role">Фитнес · Поддержание формы</div>
-            <a href="#pricing" class="trainer-link">Записаться к тренеру</a>
+            <button class="trainer-link" data-trainer>Записаться к тренеру</button>
           </div>
         </article>
-        <article class="trainer">
+        <article class="trainer" data-desc="Тренер по фитнесу, гибкости и растяжке. Ведёт программы на развитие подвижности суставов, пластичности и восстановление после нагрузок. Умеет работать с разным уровнем подготовки.">
           <div class="trainer-img"><img src="assets/media/img/trainer-violetta.jpg" alt="Виолетта Попова"></div>
           <div class="trainer-body">
             <h3>Виолетта Попова</h3>
             <div class="trainer-role">Фитнес · Гибкость и растяжка</div>
-            <a href="#pricing" class="trainer-link">Записаться к тренеру</a>
+            <button class="trainer-link" data-trainer>Записаться к тренеру</button>
           </div>
         </article>
-        <article class="trainer">
+        <article class="trainer" data-desc="Специалист по силовому тренингу и здоровью спины. Составляет программы для укрепления мышечного корсета, профилактики болей и безопасного прогресса в упражнениях.">
           <div class="trainer-img"><img src="assets/media/img/trainer-sergey.jpg" alt="Сергей Виноградов"></div>
           <div class="trainer-body">
             <h3>Сергей Виноградов</h3>
             <div class="trainer-role">Силовой тренинг · Здоровье спины</div>
-            <a href="#pricing" class="trainer-link">Записаться к тренеру</a>
+            <button class="trainer-link" data-trainer>Записаться к тренеру</button>
           </div>
         </article>
       </div>
@@ -232,49 +356,79 @@
 </section>
 
 <!-- Pricing -->
-<section class="section-pad" id="pricing">
+<section class="section-pad" id="pricing" data-reveal-group>
   <div class="container">
-    <div class="sec-head">
+    <div class="sec-head" data-reveal>
       <div>
         <div class="kicker">04 / Абонементы</div>
         <h2 style="margin-top:12px">Выбери свой <span class="accent">ритм</span></h2>
       </div>
       <p class="kicker" style="text-align:right;color:var(--gray)">Большие перемены начинаются с первого шага</p>
     </div>
-    <div class="price-grid">
-      <div class="price">
-        <div class="price-name">Старт</div>
-        <div class="price-dur">1 месяц</div>
-        <p class="price-desc">Чтобы познакомиться с клубом и сделать первый шаг.</p>
-        <ul class="price-list">
-          <li>Тренажёрный зал</li>
-          <li>Персональная поддержка</li>
-          <li>Движение к твоим целям</li>
-        </ul>
-        <a href="#top" class="btn btn-dark price-link">Уточнить стоимость</a>
+    <div class="carousel price-carousel" data-carousel="price" data-reveal>
+      <div class="price-grid carousel-track">
+
+        <article class="price" data-img="assets/media/img/gym-wide.jpg" data-badge="Проба без обязательств" data-desc="Разовое посещение тренажёрного зала — удобный способ познакомиться с клубом и попробовать тренировку без покупки абонемента. В стоимость входит пребывание в зале в течение дня, доступ к тренажёрам и кардио-зоне.">
+          <h3 class="price-name">Разовое посещение</h3>
+          <div class="price-dur">Без абонемента</div>
+          <div class="price-value">500 ₽</div>
+          <ul class="price-list">
+            <li>Тренажёрный зал</li>
+            <li>Кардио-зона</li>
+            <li>Пребывание в течение дня</li>
+          </ul>
+          <button class="btn btn-dark price-link" data-price>Узнать больше</button>
+        </article>
+
+        <article class="price hot" data-img="assets/media/img/strength.jpg" data-badge="Хит месяца" data-desc="Абонемент на один месяц — оптимальный старт, чтобы войти в режим регулярных тренировок. Выберите удобный график: до 16:00 — с экономией, либо полный день до 22:00 для тех, кто тренируется вечером.">
+          <h3 class="price-name">1 месяц</h3>
+          <div class="price-dur">30 дней</div>
+          <div class="price-rows">
+            <div class="price-row"><span>с 9:00 до 16:00</span><b>4 000 ₽</b></div>
+            <div class="price-row"><span>с 9:00 до 22:00</span><b>5 000 ₽</b></div>
+          </div>
+          <ul class="price-list">
+            <li>Тренажёрный зал</li>
+            <li>Кардио-зона</li>
+            <li>Безлимитные посещения</li>
+          </ul>
+          <button class="btn btn-dark price-link" data-price>Узнать больше</button>
+        </article>
+
+        <article class="price" data-img="assets/media/img/hero-gym.jpg" data-badge="Выгода на полгода" data-desc="Шестимесячный абонемент — выбор тех, кто настроен на системные результаты. Зал становится привычкой, а цена за месяц заметно ниже разовых и месячных тарифов. Действует только на выбранный график посещений.">
+          <h3 class="price-name">6 месяцев</h3>
+          <div class="price-dur">180 дней</div>
+          <div class="price-rows">
+            <div class="price-row"><span>с 9:00 до 16:00</span><b>22 000 ₽</b></div>
+            <div class="price-row"><span>с 9:00 до 22:00</span><b>28 000 ₽</b></div>
+          </div>
+          <ul class="price-list">
+            <li>Тренажёрный зал</li>
+            <li>Кардио-зона</li>
+            <li>Скидка к разовой стоимости</li>
+          </ul>
+          <button class="btn btn-dark price-link" data-price>Узнать больше</button>
+        </article>
+
+        <article class="price" data-img="assets/media/img/cardio.jpg" data-badge="Максимальная выгода" data-desc="Годовой абонемент — самое выгодное решение для тех, кто делает движение стилем жизни. Самый низкий месячный эквивалент и полная свобода от ежемесячного продления. Идеален для постоянных занятий.">
+          <h3 class="price-name">12 месяцев</h3>
+          <div class="price-dur">365 дней</div>
+          <div class="price-rows">
+            <div class="price-row"><span>с 9:00 до 16:00</span><b>40 000 ₽</b></div>
+            <div class="price-row"><span>с 9:00 до 22:00</span><b>50 000 ₽</b></div>
+          </div>
+          <ul class="price-list">
+            <li>Тренажёрный зал</li>
+            <li>Кардио-зона</li>
+            <li>Лучшая цена за месяц</li>
+          </ul>
+          <button class="btn btn-dark price-link" data-price>Узнать больше</button>
+        </article>
+
       </div>
-      <div class="price hot">
-        <div class="price-badge">5 лучших недель</div>
-        <div class="price-name">Ритм</div>
-        <div class="price-dur">3 месяца</div>
-        <p class="price-desc">Чтобы тренировки стали твоей любимой привычкой.</p>
-        <ul class="price-list">
-          <li>Тренажёрный зал</li>
-          <li>Персональная поддержка</li>
-          <li>Движение к твоим целям</li>
-        </ul>
-        <a href="#top" class="btn btn-dark price-link">Уточнить стоимость</a>
-      </div>
-      <div class="price">
-        <div class="price-name">Максимум</div>
-        <div class="price-dur">12 месяцев</div>
-        <p class="price-desc">Чтобы сделать движение частью своего образа жизни.</p>
-        <ul class="price-list">
-          <li>Тренажёрный зал</li>
-          <li>Персональная поддержка</li>
-          <li>Движение к твоим целям</li>
-        </ul>
-        <a href="#top" class="btn btn-dark price-link">Уточнить стоимость</a>
+      <div class="carousel-nav">
+        <button class="carousel-btn" data-carousel-prev aria-label="Предыдущие абонементы">←</button>
+        <button class="carousel-btn" data-carousel-next aria-label="Следующие абонементы">→</button>
       </div>
     </div>
     <p class="price-foot">Условия, наполнение и стоимость абонементов уточняйте у администратора клуба.</p>
@@ -282,63 +436,63 @@
 </section>
 
 <!-- News -->
-<section class="section-pad" id="news" style="background:#eef0e6">
+<section class="section-pad" id="news" style="background:#eef0e6" data-reveal-group>
   <div class="container">
-    <div class="sec-head">
+    <div class="sec-head" data-reveal>
       <div>
         <div class="kicker" style="color:var(--gray)">05 / Новости</div>
         <h2 style="margin-top:12px">В ритме <span class="accent">«Альфы»</span></h2>
       </div>
-      <a href="#top" class="link-arrow link-arrow-ink black_link">Все новости</a>
+      <button class="link-arrow link-arrow-ink black_link news-all-btn" id="newsAllBtn" aria-haspopup="dialog">Все новости</button>
     </div>
-    <div class="carousel" data-carousel>
+    <div class="carousel" data-carousel="news" data-reveal>
       <div class="news-grid carousel-track">
-        <article class="card news-card">
+        <article class="card news-card" data-cat="Знакомство с клубом" data-img="assets/media/img/gym-wide.jpg" data-desc="Первый визит в клуб — это всегда немного волнительно. Мы расскажем, что взять с собой, как проходит вводная тренировка и куда обращаться, чтобы первый день стал шагом к регулярным занятиям.">
           <div class="card-img"><img src="assets/media/img/gym-wide.jpg" alt="Тренажёрный зал"></div>
           <div class="news-body">
             <div class="news-cat">Знакомство с клубом</div>
             <h3>Твой первый день в «Альфа Фитнес»</h3>
-            <a href="#top" class="card-link">Читать далее</a>
+            <button class="card-link" data-news>Читать далее</button>
           </div>
         </article>
-        <article class="card news-card">
+        <article class="card news-card" data-cat="Советы тренера" data-img="assets/media/img/strength.jpg" data-desc="Главное правило силовых тренировок — правильная техника, а не вес. Тренер подскажет, как настроить упражнение, беременнее плавно прогрессировать и избегать травм на старте.">
           <div class="card-img"><img src="assets/media/img/strength.jpg" alt="Тренировка с тренером"></div>
           <div class="news-body">
             <div class="news-cat">Советы тренера</div>
             <h3>Техника важнее веса: тренируемся осознанно</h3>
-            <a href="#top" class="card-link">Читать далее</a>
+            <button class="card-link" data-news>Читать далее</button>
           </div>
         </article>
-        <article class="card news-card">
+        <article class="card news-card" data-cat="Забота о себе" data-img="assets/media/img/sauna.jpg" data-desc="Отдых — обязательная часть прогресса. Разбираем, как сауна, массаж и полноценный сон помогают мышцам восстанавливаться и делают тренировки более результативными.">
           <div class="card-img"><img src="assets/media/img/sauna.jpg" alt="Сауна"></div>
           <div class="news-body">
             <div class="news-cat">Забота о себе</div>
             <h3>Восстановление — тоже часть тренировки</h3>
-            <a href="#top" class="card-link">Читать далее</a>
+            <button class="card-link" data-news>Читать далее</button>
           </div>
         </article>
-        <article class="card news-card">
+        <article class="card news-card" data-cat="Новости клуба" data-img="assets/media/img/hero-gym.jpg" data-desc="В зале обновили парк тренажёров: добавили новые силовые станции и кардио-тренажёры. Узнайте, какие машины появились и как их использовать в своих программах.">
           <div class="card-img"><img src="assets/media/img/hero-gym.jpg" alt="Новое оборудование"></div>
           <div class="news-body">
             <div class="news-cat">Новости клуба</div>
             <h3>В зале появилось новое оборудование</h3>
-            <a href="#top" class="card-link">Читать далее</a>
+            <button class="card-link" data-news>Читать далее</button>
           </div>
         </article>
-        <article class="card news-card">
+        <article class="card news-card" data-cat="Акции" data-img="assets/media/img/cardio.jpg" data-desc="Открыли набор в групповые кардио-программы для всех уровней. Интенсивные и умеренные группы, удобные расписания и первые занятия по специальной цене.">
           <div class="card-img"><img src="assets/media/img/cardio.jpg" alt="Кардио-программа"></div>
           <div class="news-body">
             <div class="news-cat">Акции</div>
             <h3>Стартует набор в групповые кардио-программы</h3>
-            <a href="#top" class="card-link">Читать далее</a>
+            <button class="card-link" data-news>Читать далее</button>
           </div>
         </article>
-        <article class="card news-card">
+        <article class="card news-card" data-cat="События" data-img="assets/media/img/gym-about.jpg" data-desc="Приглашаем на день открытых дверей: бесплатная первая тренировка, экскурсия по клубу и знакомство с тренерами. Запишитесь заранее — количество мест ограничено.">
           <div class="card-img"><img src="assets/media/img/gym-about.jpg" alt="День открытых дверей"></div>
           <div class="news-body">
             <div class="news-cat">События</div>
             <h3>День открытых дверей: первая тренировка в подарок</h3>
-            <a href="#top" class="card-link">Читать далее</a>
+            <button class="card-link" data-news>Читать далее</button>
           </div>
         </article>
       </div>
@@ -351,27 +505,44 @@
 </section>
 
 <!-- CTA -->
-<section class="cta">
-  <div class="container">
-    <h2>Лучший момент начать — <span style="text-decoration:underline">сейчас</span></h2>
-    <p>Приходи знакомиться. Твоя следующая версия уже ждёт.</p>
-    <a href="tel:+79121381077" class="btn btn-dark">Записаться в клуб</a>
+<section class="cta" id="cta">
+  <div class="cta-glow" aria-hidden="true"></div>
+  <div class="container cta-inner">
+    <h2 class="cta-title"><span class="cta-line"><span class="cta-word">Лучший</span> <span class="cta-word">момент</span></span><span class="cta-line"><span class="cta-word">начать</span> <span class="cta-word accent">— сейчас</span></span></h2>
+    <p class="cta-sub">Приходи знакомиться. Твоя следующая версия уже ждёт.</p>
+    <a href="tel:+79121381077" class="btn btn-dark cta-btn">
+      <span class="cta-btn-label">Записаться в клуб</span>
+      <span class="cta-btn-arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </a>
   </div>
 </section>
 
 </main>
 
 <!-- Footer -->
-<footer class="footer">
+<footer class="footer" data-reveal-group>
   <div class="container">
-    <div class="footer-top">
+    <div class="footer-top" data-reveal>
       <div class="footer-brand">
         <a href="#top" class="logo" aria-label="ALFAFITNESS на главную">
           <img src="assets/media/img/logo-wordmark.svg" alt="ALFAFITNESS">
         </a>
         <p class="footer-slogan">Твоя сила. Твои правила. Твой клуб в Печоре.</p>
+        <div class="footer-social">
+          <a href="#top" class="social-ico" aria-label="Мы во ВКонтакте" title="ВКонтакте">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.16 18.5c-5.63 0-8.84-3.86-8.98-10.29h2.83c.09 4.7 2.16 6.7 3.8 7.11V8.21h2.64v4.06c1.62-.17 3.32-2.02 3.9-4.06h2.66c-.44 2.55-2.28 4.4-3.59 5.17 1.31.61 3.41 2.22 4.21 5.12h-2.93c-.62-1.95-2.18-3.46-4.25-3.67v3.67h-.29z"/></svg>
+          </a>
+          <a href="#top" class="social-ico" aria-label="Мы в Telegram" title="Telegram">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.4 18.7 19c-.24 1.06-.86 1.32-1.75.82l-4.83-3.56-2.33 2.24c-.26.26-.47.47-.96.47l.34-4.87 8.87-8.01c.39-.35-.08-.54-.6-.2L7.6 12.96l-4.7-1.47c-1.02-.32-1.04-1.02.22-1.51l18.37-7.09c.86-.31 1.6.2 1.41 1.51z"/></svg>
+          </a>
+          <a href="#top" class="social-ico" aria-label="Мы в Одноклассниках" title="Одноклассники">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 11a3.6 3.6 0 1 0 0-7.2A3.6 3.6 0 0 0 12 11zm0-4.9a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zm7.1 7.2c-.7-2.1-3.8-2.5-7.1-2.5s-6.4.4-7.1 2.5c-.3.9.3 1.7 1.2 1.9 2.3.6 4 .3 5.9.3v2.3l-2.4 2.4a1.4 1.4 0 1 0 2 2L12 20.7l2.4 2.4a1.4 1.4 0 1 0 2-2L14 18.7v-2.3c1.9 0 3.6.3 5.9-.3.9-.3 1.5-1.1 1.2-1.9z"/></svg>
+          </a>
+        </div>
       </div>
-      <div>
+      <div class="footer-col">
         <h3>Клуб</h3>
         <ul>
           <li><a href="#top">Главная</a></li>
@@ -380,7 +551,7 @@
           <li><a href="#pricing">Товары и услуги</a></li>
         </ul>
       </div>
-      <div>
+      <div class="footer-col">
         <h3>Полезное</h3>
         <ul>
           <li><a href="#pricing">Абонементы</a></li>
@@ -388,59 +559,83 @@
           <li><a href="#top">Контакты</a></li>
         </ul>
       </div>
-      <div>
+      <div class="footer-col footer-contact-col">
         <h3>Связаться с нами</h3>
         <ul class="footer-contact">
-          <li><a href="tel:+79121381077">+7 (912) 138-10-77</a></li>
-          <li>Печора, ул. Николая Островского, 52б</li>
-          <li><a href="#top" class="card-link" style="color:var(--lime)">Как добраться</a></li>
+          <li><a href="tel:+79121381077" class="f-contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="f-ico"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            +7 (912) 138-10-77
+          </a></li>
+          <li class="f-contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="f-ico"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Печора, ул. Николая Островского, 52б
+          </li>
+          <li><a href="#top" class="f-contact-link" style="color:var(--lime)">Как добраться</a></li>
         </ul>
       </div>
     </div>
-    <div class="footer-btm">
-      <span>© Альфа Фитнес</span>
+
+    <div class="footer-btm" data-reveal>
+      <span>© <span id="footYear"></span> Альфа Фитнес</span>
       <a href="#top">Политика конфиденциальности</a>
+      <span class="footer-clock" id="footerClock" title="Сейчас (Печора)"></span>
       <span class="motto">Двигайся вперёд</span>
     </div>
   </div>
 </footer>
 
-<script>
-  var burger = document.getElementById('burger');
-  var menu = document.getElementById('menu');
-  burger.addEventListener('click', function(){
-    var open = menu.classList.toggle('open');
-    burger.setAttribute('aria-expanded', open);
-    burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
-  });
-  menu.querySelectorAll('a').forEach(function(link){
-    link.addEventListener('click', function(){ menu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); });
-  });
+<!-- Novelty modal -->
+<div class="modal" id="novelModal" role="dialog" aria-modal="true" aria-label="Информация о направлении">
+  <div class="modal-overlay" id="novelModalOverlay"></div>
+  <div class="modal-box">
+    <button class="modal-close" id="novelModalClose" aria-label="Закрыть">×</button>
+    <div class="modal-body" id="novelModalBody"></div>
+  </div>
+</div>
 
-  // ---------- Carousel (novelties / trainers / news) ----------
-  document.querySelectorAll('[data-carousel]').forEach(function(carousel){
-    var track = carousel.querySelector('.carousel-track');
-    var prev = carousel.querySelector('[data-carousel-prev]');
-    var next = carousel.querySelector('[data-carousel-next]');
-    if(!track || !prev || !next) return;
-    var onResize = function(){};
-    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-      track.style.scrollBehavior = 'auto';
-    }
-    var step = function(){
-      // шаг = ширина одной карточки + отступ
-      var first = track.children[0];
-      var cardW = first ? first.getBoundingClientRect().width : 0;
-      return cardW ? cardW + 24 : 0;
-    };
-    var scrollByStep = function(){
-      track.scrollBy({left: step(), behavior:'smooth'});
-    };
-    next.addEventListener('click', scrollByStep);
-    prev.addEventListener('click', function(){
-      track.scrollBy({left: -step(), behavior:'smooth'});
-    });
-  });
-</script>
+<!-- Trainer modal -->
+<div class="modal" id="trainerModal" role="dialog" aria-modal="true" aria-label="Информация о тренере">
+  <div class="modal-overlay" id="trainerModalOverlay"></div>
+  <div class="modal-box">
+    <button class="modal-close" id="trainerModalClose" aria-label="Закрыть">×</button>
+    <div class="modal-body" id="trainerModalBody"></div>
+  </div>
+</div>
+
+<!-- Price modal -->
+<div class="modal" id="priceModal" role="dialog" aria-modal="true" aria-label="Информация об абонементе">
+  <div class="modal-overlay" id="priceModalOverlay"></div>
+  <div class="modal-box">
+    <button class="modal-close" id="priceModalClose" aria-label="Закрыть">×</button>
+    <div class="modal-body" id="priceModalBody"></div>
+  </div>
+</div>
+
+<!-- News catalog modal -->
+<div class="modal" id="newsAllModal" role="dialog" aria-modal="true" aria-label="Все новости клуба">
+  <div class="modal-overlay" id="newsAllOverlay"></div>
+  <div class="modal-box modal-catalog">
+    <button class="modal-close" id="newsAllClose" aria-label="Закрыть">×</button>
+    <div class="modal-catalog-head">
+      <h3 class="catalog-title">Все новости</h3>
+      <p class="catalog-sub">Выбери новость, чтобы прочитать</p>
+    </div>
+    <div class="modal-catalog-list" id="newsAllList"></div>
+  </div>
+</div>
+
+<!-- News detail modal -->
+<div class="modal" id="newsModal" role="dialog" aria-modal="true" aria-label="Чтение новости">
+  <div class="modal-overlay" id="newsOverlay"></div>
+  <div class="modal-box">
+    <button class="modal-close" id="newsClose" aria-label="Закрыть">×</button>
+    <div class="modal-body" id="newsModalBody"></div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="Наверх страницы" title="Наверх">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
